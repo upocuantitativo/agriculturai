@@ -11,7 +11,7 @@ export const SUPABASE_CONFIG = {
     // URL de tu proyecto Supabase
     // Formato: https://[proyecto-id].supabase.co
     // Obtener en: Project Settings > API > Project URL
-    url: 'https://hfqcjzadsbpmocgsqpmy.supabase.co',
+    url: 'https://TU-PROYECTO.supabase.co',
 
     // Anon (public) key de tu proyecto
     // Es segura para usar en el frontend

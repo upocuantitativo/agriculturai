@@ -8,9 +8,6 @@ Esto abrirá un servidor local automáticamente. Luego:
 
 1. Abre tu navegador Chrome
 2. Ve a: **http://localhost:8000**
-3. Inicia sesión con:
-   - **Usuario:** `manuel`
-   - **Contraseña:** `1977Bienvenida`
 
 ---
 
@@ -64,10 +61,9 @@ Luego abre: http://localhost:8000
 
 Sabrás que funciona correctamente cuando:
 
-1. ✅ Ves la página de login con fondo degradado morado
+1. ✅ Ves la página de inicio con la barra de navegación
 2. ✅ El favicon (hoja verde) aparece en la pestaña de Chrome
-3. ✅ Puedes iniciar sesión con usuario `manuel`
-4. ✅ Después del login ves la página de inicio con la navbar
+3. ✅ Ves la página de inicio con la navbar
 
 ---
 
@@ -77,7 +73,7 @@ Sabrás que funciona correctamente cuando:
 - Verifica que el servidor esté corriendo (ventana de terminal abierta)
 - Asegúrate de usar `localhost:8000` no otro puerto
 
-### "Página en blanco después del login"
+### "Página en blanco al cargar"
 - Presiona F12 en Chrome
 - Revisa la consola por errores
 - Asegúrate de estar usando un servidor, no abriendo archivos directamente

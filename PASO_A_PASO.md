@@ -48,7 +48,7 @@ Si ves esto, ¡EXCELENTE! Las tablas están creadas. ✅
 2. **Haz doble clic** en: `ABRIR_APP.bat`
 3. Verás una ventana que dice "Servidor iniciado"
 4. Se abrirá Chrome automáticamente en `http://localhost:8000`
-5. Deberías ver el **LOGIN**
+5. Deberías ver la **página de inicio**
 
 ### Opción B: Si NO tienes Python
 
@@ -56,7 +56,7 @@ Si ves esto, ¡EXCELENTE! Las tablas están creadas. ✅
 1. Ve a: **https://www.python.org/downloads/**
 2. Click en **"Download Python"** (versión más reciente)
 3. **Ejecuta el instalador**
-4. ✅ **IMPORTANTE**: Marca la casilla **"Add Python to PATH"**
+1. ✅ **IMPORTANTE**: Marca la casilla **"Add Python to PATH"**
 5. Click en "Install Now"
 6. Espera a que termine
 7. Cierra y abre una nueva terminal
@@ -99,18 +99,16 @@ Si no quieres instalar nada, puedes verlo online:
 
 ### Paso 3: Abrir Sitio
 1. Ve a: **https://upocuantitativo.github.io/agriculturai/**
-2. Deberías ver el **LOGIN**
+2. Deberías ver la **página de inicio**
 
 ---
 
 ## 🔐 INICIAR SESIÓN
 
-Una vez que veas la página de login:
+Una vez que veas la página de inicio:
 
-- **Usuario**: `manuel`
-- **Contraseña**: `1977Bienvenida`
 
-Después del login verás:
+Verás:
 - ✅ Navbar verde con opciones
 - ✅ Página de inicio
 - ✅ Icono de hoja verde en la pestaña
@@ -135,7 +133,7 @@ Después del login verás:
 **Solución**:
 1. Desinstala Python
 2. Vuelve a instalar
-3. ✅ Marca "Add Python to PATH" durante instalación
+1. ✅ Marca "Add Python to PATH" durante instalación
 
 ### "Página en blanco"
 
@@ -145,7 +143,7 @@ Después del login verás:
 - NO hagas doble clic en index.html
 - USA `ABRIR_APP.bat` o GitHub Pages
 
-### "No aparece el login"
+### "No aparece la página de inicio"
 
 **Causa**: Problema con las rutas o el servidor
 
@@ -161,11 +159,10 @@ Después del login verás:
 
 Todo funciona correctamente cuando:
 
-1. ✅ Ves página de login con fondo degradado morado
+1. ✅ Ves la página de inicio con la barra de navegación
 2. ✅ Icono de hoja verde en pestaña de Chrome
-3. ✅ Puedes iniciar sesión con usuario `manuel`
-4. ✅ Navbar verde aparece después del login
-5. ✅ Puedes navegar entre páginas
+3. ✅ Navbar verde aparece al cargar
+4. ✅ Puedes navegar entre páginas
 
 ---
 
@@ -185,11 +182,7 @@ Todo funciona correctamente cuando:
 **Supabase:**
 - URL: Ya configurada en `config/supabase-config.js`
 - API Key: Ya configurada
-- Password: `dray*J3q-HLt3qU`
 
-**Login App:**
-- Usuario: `manuel`
-- Contraseña: `1977Bienvenida`
 
 ---
 

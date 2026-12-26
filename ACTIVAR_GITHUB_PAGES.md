@@ -54,20 +54,17 @@ Una vez que veas el check verde ✅:
 1. Abre: **https://upocuantitativo.github.io/agriculturai/**
 
 Deberías ver:
-- ✅ Página de login con fondo degradado
+- ✅ Página de inicio con la barra de navegación
 - ✅ Icono de hoja verde en la pestaña
-- ✅ Formulario de usuario y contraseña
 
 ---
 
 ## 🔐 Iniciar Sesión
 
-- **Usuario**: `manuel`
-- **Contraseña**: `1977Bienvenida`
 
 ---
 
-## ✨ Después del Login
+## ✨ Qué puedes hacer
 
 Verás:
 - Navbar verde con menú
@@ -178,9 +175,6 @@ Si haces cambios en el código:
 **Tu sitio:**
 https://upocuantitativo.github.io/agriculturai/
 
-**Login:**
-- Usuario: `manuel`
-- Contraseña: `1977Bienvenida`
 
 ---
 

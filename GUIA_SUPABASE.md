@@ -35,7 +35,7 @@ Ya tienes una organización creada:
 
 Ya tienes un proyecto:
 - **Nombre:** `upocuantitativo's Project`
-- **Contraseña de base de datos:** `dray*J3q-HLt3qU` (¡guárdala bien!)
+- **Contraseña de base de datos:** la que generes en Supabase. No la escribas en este repositorio, que es público.
 - **Región:** Selecciona la más cercana (South America - São Paulo recomendado)
 
 **Espera 2-3 minutos** mientras Supabase configura tu base de datos.

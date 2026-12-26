@@ -11,3 +11,8 @@ Thumbs.db
 *.swp
 *.swo
 *~
+.claude/
+*.bak
+*.pem
+*.key
+*secret*

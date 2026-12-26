@@ -81,7 +81,7 @@ https://upocuantitativo.github.io/agriculturai/
 ```
 
 **Deberías ver:**
-- ✅ Página de login con fondo degradado morado/azul
+- ✅ Página de inicio con la barra de navegación
 - ✅ Icono de hoja verde en la pestaña del navegador
 - ✅ Formulario para iniciar sesión
 
@@ -91,14 +91,10 @@ https://upocuantitativo.github.io/agriculturai/
 
 Usa estas credenciales:
 
-```
-Usuario: manuel
-Contraseña: 1977Bienvenida
-```
 
 ---
 
-## ✨ DESPUÉS DEL LOGIN
+## ✨ QUÉ PUEDES HACER
 
 Verás:
 - ✅ Navbar verde con menú de navegación
@@ -202,7 +198,6 @@ Funciona en:
    → Esperar check verde ✅
 
 3️⃣ https://upocuantitativo.github.io/agriculturai/
-   → Login: manuel / 1977Bienvenida
 
 ---
 
